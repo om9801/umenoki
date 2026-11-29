@@ -1,0 +1,19 @@
+{
+  "name": "umenoki-molding-cost",
+  "version": "1.0.0",
+  "description": "自動車部品プラスチック射出成形 製品別原価計算・在庫管理システム",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server.js",
+    "test": "node --no-warnings=ExperimentalWarning --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
